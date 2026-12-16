@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>14-Tage-Schlaftagebuch kostenlos | Dr. André Alesi</title>
-<meta name="description" content="Halte 14 Tage lang fest, wann du schläfst und wann du wach liegst. Vergleiche dann, was du an den Tagen vor deinen besten Nächten gemacht hast.">
+<meta name="description" content="Melde dich für Dr. André Alesis Newsletter mit Schlaftipps an und lade dir dein kostenloses 14-Tage-Schlaftagebuch als PDF herunter.">
 <meta name="theme-color" content="#081a2e"><meta name="referrer" content="origin">
 <meta name="robots" content="noindex, nofollow">
 <meta name="twitter:card" content="summary_large_image">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Dr. André Alesis 14-Tage-Schlaftagebuch mit einer Seite zum Ausfüllen">
 <meta property="og:type" content="website"><meta property="og:locale" content="de_DE">
-<meta property="og:title" content="14-Tage-Schlaftagebuch kostenlos | Dr. André Alesi"><meta property="og:description" content="Halte 14 Tage lang fest, wann du schläfst und wann du wach liegst. Vergleiche dann, was du an den Tagen vor deinen besten Nächten gemacht hast.">
+<meta property="og:title" content="14-Tage-Schlaftagebuch kostenlos | Dr. André Alesi"><meta property="og:description" content="Melde dich für Dr. André Alesis Newsletter mit Schlaftipps an und lade dir dein kostenloses 14-Tage-Schlaftagebuch als PDF herunter.">
 <meta property="og:image" content="https://andre-alesi.de/assets/schlaftagebuch/teilen.jpg"><meta property="og:url" content="https://andre-alesi.de/schlaftagebuch">
 <link rel="canonical" href="https://andre-alesi.de/schlaftagebuch">
 <link rel="icon" href="/brand/favicon-neu.svg" type="image/svg+xml">
@@ -38,6 +38,7 @@
   <form id="anfrage" name="alesi-schlaftagebuch" method="POST" action="/schlaftagebuch-danke" data-netlify="true" netlify-honeypot="bot-field">
    <input type="hidden" name="form-name" value="alesi-schlaftagebuch">
    <input type="hidden" name="quelle" value="direkt">
+   <input type="hidden" name="einwilligung_version" value="schlaftagebuch-2026-12-16-v1">
    <p hidden><label>Leer lassen <input type="text" name="bot-field" tabindex="-1" autocomplete="off"></label></p>
    <div class="fields">
     <label>Vorname
@@ -47,9 +48,10 @@
      <input name="email" id="email" type="email" inputmode="email" placeholder="name@beispiel.de" autocomplete="email" autocapitalize="none" spellcheck="false" required maxlength="254" pattern=".+@.+[.].+" title="Bitte gib deine vollständige E-Mail-Adresse ein.">
     </label>
    </div>
-   <label class="opt"><input type="checkbox" name="newsletter_wunsch" value="ja">
-    <span>Schlaftipps per Newsletter (optional)</span>
-   </label>
+   <div class="opt">
+    <input type="checkbox" id="newsletter" name="newsletter_wunsch" value="ja" required autocomplete="off">
+    <span><label for="newsletter">Ja, ich abonniere den Newsletter von Dr. André Alesi mit Schlaftipps per E-Mail. Jederzeit abbestellbar.</label> <a href="/datenschutz#schlaftagebuch" target="_blank" rel="noopener">Datenschutz</a></span>
+   </div>
    <button class="action" type="submit">Kostenlos herunterladen <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg></button>
   </form>
  </div>

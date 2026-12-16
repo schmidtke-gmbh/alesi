@@ -42,8 +42,10 @@ h1 em{color:var(--light);font-weight:430}
  background:#fffaf4;font:400 16px/1.5 Poppins,Arial,sans-serif
 }
 .fields input::placeholder{color:#607081;opacity:1}
-.opt{display:flex;align-items:center;gap:10px;padding:20px 0 23px;cursor:pointer;font-size:14px;color:#eef3f8}
-.opt input{margin:0;flex:none;width:19px;height:19px;accent-color:var(--light);cursor:pointer}
+.opt{display:flex;align-items:flex-start;gap:11px;padding:18px 0 21px;font-size:13px;line-height:1.5;color:#eef3f8}
+.opt input{margin:0;flex:none;width:20px;height:20px;accent-color:var(--light);cursor:pointer}
+.opt label{cursor:pointer}
+.opt a{color:var(--light);text-decoration:underline;text-underline-offset:2px}
 .action,.pvbar,.pvnav,.x,.pvnav>button{display:flex;align-items:center}
 .action{font-weight:500;justify-content:center;gap:12px}
 .take .action{width:100%}
@@ -110,12 +112,12 @@ dialog::backdrop{background:#021124c9;backdrop-filter:blur(8px)}
  body{background:radial-gradient(ellipse 94% 55% at 53% 43%,#25486b,#102d4c 44%,#081a2e 88%)}
  .hero{
   grid-template-columns:100%;grid-template-areas:"intro" "image" "form";
-  padding:clamp(22px,4svh,48px) max(7%, (100% - 420px)/2) 10px;row-gap:clamp(22px,3.8svh,43px)
+  padding:clamp(20px,3.5svh,48px) max(7%, (100% - 420px)/2) 10px;row-gap:clamp(20px,3.1svh,43px)
  }
  .intro{text-align:center}
  .brand{width:clamp(132px,37vw,158px);margin:0 auto clamp(16px,3svh,32px)}
  h1{font-size:clamp(26px,9vw,46px)}
- .spread{width:min(70vw,33svh,320px)}
+ .spread{width:min(70vw,31svh,320px)}
  .sky{inset:-18px -7vw;mask-image:linear-gradient(transparent,black 25% 75%,transparent)}
  .orbits{width:min(86%,43svh,405px)}
  .fields{gap:12px}
@@ -142,6 +144,14 @@ dialog::backdrop{background:#021124c9;backdrop-filter:blur(8px)}
 @media(max-width:360px){
  .take .action{font-size:14px}
  .pvnav .action svg{display:none}
+}
+@media(max-width:800px) and (max-height:620px){
+ .hero{row-gap:11px;padding-top:12px}
+ .brand{margin-bottom:9px;width:110px}
+ .fields{gap:6px}
+ .opt{padding:10px 0}
+ .spread{width:min(23svh,54vw)}
+ footer{padding:6px 0 10px}
 }
 @media(prefers-reduced-motion:reduce){
  html{scroll-behavior:auto}
