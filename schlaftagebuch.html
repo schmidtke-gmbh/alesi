@@ -4,7 +4,7 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>14-Tage-Schlaftagebuch kostenlos | Dr. André Alesi</title>
 <meta name="description" content="Halte 14 Tage lang fest, wann du schläfst und wann du wach liegst. Vergleiche dann, was du an den Tagen vor deinen besten Nächten gemacht hast.">
-<meta name="theme-color" content="#081a2e"><meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="theme-color" content="#081a2e"><meta name="referrer" content="origin">
 <meta name="robots" content="noindex, nofollow">
 <meta name="twitter:card" content="summary_large_image">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
@@ -22,24 +22,46 @@
 </head>
 <body class="detail">
 <a href="#inhalt" class="skip">Zum Inhalt</a>
-<header><div class="wrap head"><a class="brand" href="https://andre-alesi.de/"><img width="220" height="56" alt="Dr. André Alesi · Sleep to Life" src="/assets/schlaftagebuch/logo-weiss.svg"></a></div></header>
+<header><div class="wrap head"><a class="brand" href="/"><img width="220" height="56" alt="Dr. André Alesi · Sleep to Life" src="/assets/schlaftagebuch/logo-weiss.svg"></a></div></header>
 <main id="inhalt"><section class="night"><div class="wrap hero">
- <div class="intro"><p class="eyebrow">14-Tage-Schlaftagebuch</p><h1>Wann schläfst du <em>besonders gut?</em></h1>
- <p class="lead">Halte 14 Tage lang fest, wann du schläfst und wann du wach liegst. Vergleiche dann, was du an den Tagen vor deinen besten Nächten gemacht hast.</p></div>
- <div class="take"><a class="action" href="/schlaf/downloads/Dr-Andre-Alesi-schlaftagebuch.pdf" target="_blank" rel="noopener">PDF kostenlos öffnen <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-6-6 6 6-6 6"/></svg></a>
- <p class="micro"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12 5 5L20 6"/></svg>Ausfüllbares PDF <i></i> 7 Seiten <i></i> Zum Ausdrucken</p>
+ <div class="intro">
+   <p class="eyebrow">14 Tage · Kostenloses PDF</p>
+   <h1>Dein <em>Schlaftagebuch</em></h1>
+   <p class="lead">Notiere, wie du schläfst und was am Tag davor los war. Was fällt dir bei deinen besten Nächten auf?</p>
+ </div>
+ <div class="take">
+  <form id="anfrage" name="alesi-schlaftagebuch" method="POST" action="/schlaftagebuch-danke" data-netlify="true" netlify-honeypot="bot-field">
+   <input type="hidden" name="form-name" value="alesi-schlaftagebuch">
+   <input type="hidden" name="quelle" value="direkt">
+   <p hidden><label>Leer lassen <input type="text" name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+   <div class="fields">
+    <label>Vorname
+     <input name="vorname" id="vorname" type="text" placeholder="Dein Vorname" autocomplete="given-name" required maxlength="70" pattern=".*&#92;S.*" title="Bitte gib deinen Vornamen ein.">
+    </label>
+    <label>E-Mail-Adresse
+     <input name="email" id="email" type="email" inputmode="email" placeholder="name@beispiel.de" autocomplete="email" autocapitalize="none" spellcheck="false" required maxlength="254" pattern=".+@.+[.].+" title="Bitte gib deine vollständige E-Mail-Adresse ein.">
+    </label>
+   </div>
+   <label class="opt"><input type="checkbox" name="newsletter_wunsch" value="ja">
+    <span>Ich möchte Dr. André Alesis Newsletter mit Schlaftipps. <span>Freiwillig, jederzeit abmeldbar.</span></span>
+   </label>
+   <button class="action" type="submit">Kostenlos zum PDF <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-6-6 6 6-6 6"/></svg></button>
+   <p class="notice">Download auf der nächsten Seite. <a href="/datenschutz#schlaftagebuch" target="_blank" rel="noopener">Datenschutz</a></p>
+  </form>
  </div>
  <div class="stage"><div class="sky" aria-hidden="true"><div class="orbits"><i></i><i></i><i></i><i></i><b></b><b></b></div></div>
- <button class="spread" aria-label="PDF-Vorschau öffnen" aria-haspopup="dialog" type="button" data-preview>
+ <a href="/assets/schlaftagebuch/beispiel.webp" class="spread" aria-label="PDF-Vorschau öffnen" aria-haspopup="dialog" data-preview>
   <span class="inner"><img src="/assets/schlaftagebuch/schlaftagebuch-1.webp" alt="" width="1054" height="1490"></span>
   <span class="cover"><img fetchpriority="high" src="/assets/schlaftagebuch/schlaftagebuch-0.webp" alt="Titelseite von Dr. André Alesi" width="1054" height="1490"></span>
   <span class="look"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.2" cy="10.2" r="6.9"/><path d="m16 16 5 5M7 10h6m-3-3v6"/></svg> Blick ins PDF</span>
- </button></div></div></section>
+ </a>
+ <p class="micro">7 Seiten <i></i> Digital ausfüllbar <i></i> Zum Ausdrucken</p>
+ </div></div></section>
 <section class="story"><div class="wrap duo">
  <figure><img src="/fotos/andre-bett-hoch.webp" alt="Dr. André Alesi" loading="lazy"><figcaption>Dr. André Alesi<small>Schlafwissenschaftler</small></figcaption></figure>
  <div class="steps"><p class="eyebrow">Morgens und abends</p><h2>Vom ersten Eintrag <em>zum Rückblick</em></h2>
  <ol><li><span>01</span><div><h3>Am Abend anfangen</h3><p>Eine Spalte beginnt um 18 Uhr. Trage mit den Kürzeln im Zeitraster ein, wann du gegessen, gelesen oder dich bewegt hast.</p></div></li><li><span>02</span><div><h3>Morgens die Nacht ergänzen</h3><p>Markiere Schlaf und Wachphasen. Das Beispiel zeigt dir, wie du auch eine kurze Unterbrechung in derselben Stunde festhältst.</p></div></li><li><span>03</span><div><h3>Zwei Wochen vergleichen</h3><p>Lege beide Zeitraster nebeneinander. Was fällt dir bei deinen besten Nächten auf? Fünf Fragen helfen dir, wiederkehrende Muster zu erkennen.</p></div></li></ol>
- <button class="textlink" data-preview aria-haspopup="dialog"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/></svg> Innenseiten ansehen <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-6-6 6 6-6 6"/></svg></button>
+ <a href="/assets/schlaftagebuch/beispiel.webp" class="textlink" data-preview aria-haspopup="dialog"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/></svg> Innenseiten ansehen <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-6-6 6 6-6 6"/></svg></a>
  </div></div></section>
 <section class="faq"><div class="wrap duo"><h2>Häufige <em>Fragen</em></h2>
  <div><details><summary>Wie trage ich eine unterbrochene Nacht ein?</summary><p>Schreibe X für Schlaf und W für eine Wachphase im Bett. Wenn du innerhalb einer Stunde beides erlebt hast, trage XW ein. Eine grobe Schätzung am Morgen genügt.</p></details>
@@ -47,11 +69,16 @@
  <details><summary>Brauche ich einen Schlaftracker?</summary><p>Nein. Schätze morgens, wann du eingeschlafen bist und wie lange du zwischendurch wach warst. Du brauchst nachts nicht auf die Uhr zu schauen.</p></details>
  <details><summary>Wie fange ich an?</summary><p>Auf Seite 2 findest du das ausgefüllte Beispiel für deine erste Nacht. Deine Einträge helfen dir, Beobachtungen zu sammeln. Sie ersetzen keine Diagnose. Wenn dich Schlafprobleme anhaltend belasten, lass sie ärztlich abklären.</p></details></div>
 </div></section>
-<section class="cta"><div class="wrap"><p class="eyebrow">Dein kostenloses PDF</p><h2>14-Tage-Schlaftagebuch</h2><a class="action" href="/schlaf/downloads/Dr-Andre-Alesi-schlaftagebuch.pdf" download>PDF herunterladen <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg></a></div></section>
-</main><footer><div class="wrap foot"><span>© Dr. André Alesi</span><nav aria-label="Service"><a href="https://andre-alesi.de/kontakt">Kontakt</a><a href="https://andre-alesi.de/impressum">Impressum</a><a href="https://andre-alesi.de/datenschutz">Datenschutz</a></nav></div></footer>
+<section class="cta"><div class="wrap"><p class="eyebrow">Dein kostenloses PDF</p><h2>14-Tage-Schlaftagebuch</h2><a class="action" href="#anfrage">Zum Formular <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-6-6 6 6-6 6"/></svg></a></div></section>
+</main><footer><div class="wrap foot"><span>© Dr. André Alesi</span><nav aria-label="Service"><a href="/kontakt">Kontakt</a><a href="/impressum">Impressum</a><a href="/datenschutz">Datenschutz</a></nav></div></footer>
 <dialog class="preview" id="preview" aria-label="Einblick ins PDF">
  <div class="pvbar"><p id="sheetTitle" aria-live="polite"></p><button class="x" aria-label="Vorschau schließen" data-close><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14m0-14L5 19"/></svg></button></div>
- <div class="page"><img src="/assets/schlaftagebuch/schlaftagebuch-0.webp" width="1054" height="1490" alt="Schlaftagebuch, Titelseite" data-label="Titelseite · Seite 1 von 7" loading="lazy" hidden><img src="/assets/schlaftagebuch/schlaftagebuch-1.webp" width="1054" height="1490" alt="Schlaftagebuch, Zeitraster" data-label="Zeitraster · Seite 3 von 7" loading="lazy" hidden><img src="/assets/schlaftagebuch/schlaftagebuch-2.webp" width="1054" height="1490" alt="Schlaftagebuch, Wochenblatt" data-label="Wochenblatt · Seite 4 von 7" loading="lazy" hidden></div>
- <div class="pvnav"><button type="button" aria-label="Vorige Vorschauseite" id="prev"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-6-6 6 6-6 6"/></svg></button><a class="action" href="/schlaf/downloads/Dr-Andre-Alesi-schlaftagebuch.pdf" target="_blank" rel="noopener">PDF öffnen <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-6-6 6 6-6 6"/></svg></a><button type="button" id="next" aria-label="Nächste Vorschauseite"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-6-6 6 6-6 6"/></svg></button></div>
+ <div class="page">
+  <img src="/assets/schlaftagebuch/schlaftagebuch-0.webp" width="1054" height="1490" alt="Schlaftagebuch, Titelseite" data-label="Titelseite · Seite 1 von 7" loading="lazy" hidden>
+  <img src="/assets/schlaftagebuch/beispiel.webp" width="1000" height="1414" alt="Ausgefülltes Beispiel für eine Nacht" data-label="Beispiel · Seite 2 von 7" loading="lazy" hidden>
+  <img src="/assets/schlaftagebuch/schlaftagebuch-1.webp" width="1054" height="1490" alt="Schlaftagebuch, Zeitraster" data-label="Zeitraster · Seite 3 von 7" loading="lazy" hidden>
+  <img src="/assets/schlaftagebuch/schlaftagebuch-2.webp" width="1054" height="1490" alt="Schlaftagebuch, Wochenblatt" data-label="Wochenblatt · Seite 4 von 7" loading="lazy" hidden>
+ </div>
+ <div class="pvnav"><button type="button" aria-label="Vorige Vorschauseite" id="prev"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-6-6 6 6-6 6"/></svg></button><a class="action" href="#anfrage">Zum Formular <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-6-6 6 6-6 6"/></svg></a><button type="button" id="next" aria-label="Nächste Vorschauseite"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-6-6 6 6-6 6"/></svg></button></div>
 </dialog>
 </body></html>

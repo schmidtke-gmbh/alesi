@@ -1,5 +1,25 @@
 (() => {
   'use strict';
+  const form = document.querySelector('#anfrage');
+  const submit = form.querySelector('[type=submit]');
+  // Nur bekannte Quellen speichern, keine freien URL-Parameter oder Nutzerkennungen.
+  const source = (new URLSearchParams(location.search).get('utm_source') || '').toLowerCase();
+  const sources = ['manychat', 'instagram', 'facebook', 'youtube', 'newsletter', 'podcast', 'website'];
+  form.elements.quelle.value = sources.includes(source) ? source : 'direkt';
+
+  form.addEventListener('submit', event => {
+    if (submit.disabled) {
+      event.preventDefault();
+      return;
+    }
+    submit.disabled = true;
+    submit.setAttribute('aria-busy', 'true');
+  });
+  window.addEventListener('pageshow', () => {
+    submit.disabled = false;
+    submit.removeAttribute('aria-busy');
+  });
+
   const dialog = document.querySelector('#preview');
   const pages = Array.from(dialog.querySelectorAll('.page img'));
   const title = dialog.querySelector('#sheetTitle');
@@ -11,12 +31,10 @@
     title.textContent = pages[current].dataset.label;
   }
 
-  document.querySelectorAll('[data-preview]').forEach(button => {
-    button.addEventListener('click', () => {
-      if (!dialog.showModal) {
-        location.href = document.querySelector('.take .action').href;
-        return;
-      }
+  document.querySelectorAll('[data-preview]').forEach(link => {
+    link.addEventListener('click', event => {
+      if (!dialog.showModal || event.ctrlKey || event.metaKey || event.shiftKey) return;
+      event.preventDefault();
       show(1);
       dialog.showModal();
       dialog.scrollTop = 0;
@@ -25,6 +43,7 @@
   dialog.querySelector('#prev').addEventListener('click', () => show(current - 1));
   dialog.querySelector('#next').addEventListener('click', () => show(current + 1));
   dialog.querySelector('[data-close]').addEventListener('click', () => dialog.close());
+  dialog.querySelector('a[href="#anfrage"]').addEventListener('click', () => dialog.close());
   dialog.addEventListener('keydown', event => {
     if (event.key === 'ArrowRight') show(current + 1);
     if (event.key === 'ArrowLeft') show(current - 1);
