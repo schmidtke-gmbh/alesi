@@ -1,13 +1,13 @@
 import { getStore } from '@netlify/blobs'
 
-export const config = {
-  path: [
-    '/schlaftagebuch-danke', '/schlaftagebuch-danke/', '/schlaftagebuch-danke.html',
-    '/schlaf/downloads/Dr-Andre-Alesi-schlaftagebuch.pdf'
-  ]
-}
-
 const thanks = '/schlaftagebuch-danke'
+const pdf = '/schlaf/downloads/Dr-Andre-Alesi-schlaftagebuch.pdf'
+// Netlify liefert statische Dateien unabhängig von der Großschreibung aus.
+// Die Edge-Routen müssen dieselben Schreibweisen abdecken.
+const route = path => '^' + path.toLowerCase().replaceAll('.', '[.]')
+  .replace(/[a-z]/g, c => '[' + c + c.toUpperCase() + ']') + '/*$'
+export const config = { pattern: [thanks, thanks + '.html', pdf].map(route) }
+
 const cookie = '__Host-alesi-tagebuch'
 const lifetime = 3600
 const headers = {
